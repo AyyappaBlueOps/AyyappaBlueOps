@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Ayyappa 👋
 
-<!--
-**AyyappaBlueOps/AyyappaBlueOps** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security Engineer focused on Detection, Hunting & Incident Response.
 
-Here are some ideas to get you started:
+## What I'm working on
+- Detecting Active Directory attacks with Wazuh (lab + write-ups)
+- Building a threat hunting playbook mapped to MITRE ATT&CK
+- Learning Splunk, Linux, and DFIR fundamentals
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Wazuh • Active Directory • Sophos EDR/XDR • Firewall • Splunk (learning) • Linux (learning) • MITRE ATT&CK
+
+## Find me
+LinkedIn: https://www.linkedin.com/in/ayyappathota/
